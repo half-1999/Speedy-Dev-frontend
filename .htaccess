@@ -1,0 +1,1 @@
+RewriteRule ^test$ 404.html [L]
